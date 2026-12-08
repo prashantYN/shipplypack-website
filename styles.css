@@ -21,7 +21,7 @@
   --shadow-lg: 0 18px 48px rgba(11, 31, 58, .18);
   --font-head: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
   --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-  --nav-h: 68px;
+  --nav-h: 78px;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -60,11 +60,12 @@ address { font-style: normal; }
 .nav.is-scrolled { box-shadow: 0 4px 18px rgba(11, 31, 58, .08); }
 .nav__inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: var(--nav-h); }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; flex: none; }
-.brand__icon { width: 42px; height: 42px; }
+.brand__icon { height: 54px; width: auto; }
 .brand__text { display: flex; flex-direction: column; line-height: 1.1; }
-.brand__name { font: 800 19px/1.1 var(--font-head); color: var(--navy); letter-spacing: -.01em; }
-.brand__name b { font-weight: 700; font-size: 11.5px; letter-spacing: .2em; color: var(--blue); margin-left: 2px; vertical-align: 2px; }
-.brand__tag { font: 500 11px/1.3 var(--font-body); color: var(--kraft); letter-spacing: .02em; margin-top: 3px; }
+.brand__name { font: 800 22px/1.1 var(--font-head); color: var(--navy); letter-spacing: -.01em; }
+.brand__name i { font-style: normal; color: var(--blue); }
+.brand__name b { font-weight: 700; font-size: 12px; letter-spacing: .22em; color: var(--navy); margin-left: 4px; vertical-align: 3px; }
+.brand__tag { font: 500 12px/1.3 var(--font-body); color: var(--kraft); letter-spacing: .02em; margin-top: 4px; }
 .nav__links { display: none; }
 .nav__cta { display: none; }
 .nav__toggle { display: inline-flex; flex-direction: column; justify-content: center; gap: 5px; width: 44px; height: 44px; padding: 10px; border: 1px solid var(--line); border-radius: 12px; background: #fff; cursor: pointer; }
@@ -236,11 +237,8 @@ address { font-style: normal; }
 .footer h4 { color: #fff; font-size: 15px; letter-spacing: .04em; margin-bottom: 14px; }
 .footer a { color: #DCE6F2; text-decoration: none; }
 .footer a:hover { color: #fff; text-decoration: underline; }
-.footer__logo { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
-.footer__logo img { max-height: 56px; width: auto; }
-.footer__icon { width: 52px; height: 52px; background: #fff; border-radius: 12px; padding: 4px; }
-.footer__logo strong { display: block; color: #fff; font: 800 19px/1.2 var(--font-head); }
-.footer__logo em { display: block; font-style: normal; color: var(--kraft); font-size: 13px; }
+.footer__logo { display: inline-block; background: #fff; border-radius: 16px; padding: 16px 20px; margin-bottom: 18px; box-shadow: 0 8px 24px rgba(0, 0, 0, .25); }
+.footer__logo img { width: 220px; height: auto; }
 .footer__list { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
 .footer__bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; border-top: 1px solid rgba(255, 255, 255, .1); margin-top: 48px; padding-top: 20px; padding-bottom: 96px; font-size: 13.5px; color: #8094AD; }
 @media (min-width: 700px) { .footer__bottom { padding-bottom: 28px; } }
@@ -253,9 +251,9 @@ address { font-style: normal; }
 @keyframes pulse { from { transform: scale(1); opacity: .7; } to { transform: scale(1.5); opacity: 0; } }
 
 /* Small phones: keep header compact */
-@media (max-width: 380px) {
-  .brand__icon { width: 36px; height: 36px; }
-  .brand__name { font-size: 17px; }
+@media (max-width: 420px) {
+  .brand__icon { height: 44px; }
+  .brand__name { font-size: 18px; }
   .brand__name b { font-size: 10px; letter-spacing: .14em; }
   .brand__tag { font-size: 10px; }
 }

@@ -11,7 +11,9 @@ Live at **https://shipplypack.in** (GitHub Pages + custom domain).
 | `index.html` | The whole one-page site, SEO + Open Graph tags, JSON-LD `LocalBusiness` schema |
 | `styles.css` | Mobile-first styles, brand palette as CSS variables at the top |
 | `script.js` | Mobile menu, quote form validation, WhatsApp / email message builder |
-| `favicon.svg` | SP cube favicon |
+| `assets/logo.png` | Full ShipPly Packaging logo (transparent), used in the footer |
+| `assets/logo-mark.png` | SP mark used in the navbar |
+| `assets/favicon-*.png` | Favicons made from the SP mark |
 | `og-image.png` | 1200×630 social share image |
 | `CNAME` | Custom domain for GitHub Pages (`shipplypack.in`) |
 
@@ -24,7 +26,7 @@ No build step and no frameworks: edit a file, commit, push, and Pages republishe
    const PHONE_NUMBER = "+91 81471 26152";
    ```
    Every phone link, WhatsApp button and the floating WhatsApp bubble use it. Also update `"telephone"` in the JSON-LD block in `index.html` and the no-JS fallback text marked `PHONE:` in the footer.
-2. **Logo image (optional)**: the site draws the SP cube as inline SVG. To show your own artwork in the footer, add it as `assets/logo.png`; `script.js` swaps it in automatically when the file exists.
+2. **Logo**: the footer shows `assets/logo.png` and the navbar shows `assets/logo-mark.png`. Replace those files (same names, transparent PNG) to update the logo.
 3. **Postal code**: the JSON-LD address uses `562105` (Sidlaghatta). Change it if Yannangur uses a different PIN.
 
 ## How the quote form works

@@ -33,19 +33,6 @@ const SALES_EMAIL = "sales@shipplypack.in";
   const year = document.getElementById("year");
   if (year) year.textContent = new Date().getFullYear();
 
-  // ---- Optional raster logo: use assets/logo.png when it exists ----
-  const slot = document.querySelector("[data-logo-slot]");
-  if (slot) {
-    const img = new Image();
-    img.onload = () => {
-      img.alt = "ShipPly Packaging logo";
-      img.width = Math.round((img.naturalWidth / img.naturalHeight) * 56) || 160;
-      img.height = 56;
-      slot.replaceChildren(img);
-    };
-    img.src = "assets/logo.png";
-  }
-
   // ---- Sticky nav shadow + mobile menu ----
   const nav = document.querySelector(".nav");
   const toggle = document.querySelector(".nav__toggle");
