@@ -4,7 +4,7 @@
 // EDIT ME: Sales phone / WhatsApp number, in international format.
 // This one constant drives every phone link and WhatsApp button.
 // ============================================================
-const PHONE_NUMBER = "+91 98XXX XXXXX";
+const PHONE_NUMBER = "+91 81471 26152";
 const SALES_EMAIL = "sales@shipplypack.in";
 
 (function () {

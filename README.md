@@ -21,9 +21,9 @@ No build step and no frameworks: edit a file, commit, push, and Pages republishe
 
 1. **Phone / WhatsApp number**: edit the one constant at the top of `script.js`:
    ```js
-   const PHONE_NUMBER = "+91 98XXX XXXXX";   // e.g. "+91 98450 12345"
+   const PHONE_NUMBER = "+91 81471 26152";
    ```
-   Every phone link, WhatsApp button and the floating WhatsApp bubble use it. While it is still a placeholder, WhatsApp opens with the message pre-filled and asks the visitor to choose a contact. Also update `"telephone"` in the JSON-LD block in `index.html` and the no-JS fallback text marked `PHONE:` in the footer.
+   Every phone link, WhatsApp button and the floating WhatsApp bubble use it. Also update `"telephone"` in the JSON-LD block in `index.html` and the no-JS fallback text marked `PHONE:` in the footer.
 2. **Logo image (optional)**: the site draws the SP cube as inline SVG. To show your own artwork in the footer, add it as `assets/logo.png`; `script.js` swaps it in automatically when the file exists.
 3. **Postal code**: the JSON-LD address uses `562105` (Sidlaghatta). Change it if Yannangur uses a different PIN.
 
