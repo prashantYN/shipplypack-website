@@ -257,3 +257,21 @@ address { font-style: normal; }
   .brand__name b { font-size: 10px; letter-spacing: .14em; }
   .brand__tag { font-size: 10px; }
 }
+
+/* Larger navbar lockup on desktop */
+@media (min-width: 960px) {
+  :root { --nav-h: 84px; }
+  .brand { gap: 12px; }
+  .brand__icon { height: 60px; }
+  .brand__name { font-size: 26px; }
+  .brand__name b { font-size: 13px; vertical-align: 4px; }
+  .brand__tag { font-size: 13px; }
+}
+.nav__links a { white-space: nowrap; }
+@media (min-width: 960px) and (max-width: 1180px) {
+  .nav__links a { padding: 8px 8px; font-size: 14px; }
+  .brand__icon { height: 52px; }
+  .brand__name { font-size: 22px; }
+  .brand__name b { font-size: 12px; }
+  .brand__tag { font-size: 12px; }
+}
